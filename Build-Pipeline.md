@@ -34,3 +34,5 @@ The nightly release will happen automatically from build to release. This only h
 
 ### Production / NuGet.org
 If a tag is created, either from GitHub or directly through Git, a build is triggered that will result in a release that goes to NuGet.org. The release itself is gated and will require approval from either [Gerald](https://github.com/jfversluis) or [Javier](https://github.com/jsuarezruiz).
+
+The NuGet is pushed through an API key that is connected to the [XamarinCommunityToolkit organization](https://www.nuget.org/profiles/XamarinCommunityToolkit) on NuGet.org. That way it does not rely on a single person or account.
