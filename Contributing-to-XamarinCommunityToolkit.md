@@ -1,5 +1,16 @@
 !!! This a work in progress !!!
 
+On this page you will find different scenarios that might be true to you depending on who you are or what you want to do. Please find the scenario that seems to describe you or your situation the best and go from there. Are you missing a scenario or is a scenario missing a step? Please open an issue!
+
+***
+
+* [I am a first-time contributor, what should I know?](#i-am-a-first-time-contributor-what-should-i-know)
+* [I have a great idea for a feature, what do I do?](#i-have-a-great-idea-for-a-feature-what-do-i-do)
+* [# I've opened a PR, what can I expect?](#ive-opened-a-pr-what-can-i-expect)
+
+***
+
+
 # I am a first-time contributor, what should I know?
 First of all: keep breathing. We'll get through this together. Contributing for the first time to a big(ger) open-source project can be overwhelming, but we're here to help.
 
