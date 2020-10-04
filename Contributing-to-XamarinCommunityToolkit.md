@@ -6,7 +6,7 @@ On this page you will find different scenarios that might be true to you dependi
 
 * [I am a first-time contributor, what should I know?](#i-am-a-first-time-contributor-what-should-i-know)
 * [I have a great idea for a feature, what do I do?](#i-have-a-great-idea-for-a-feature-what-do-i-do)
-* [# I've opened a PR, what can I expect?](#ive-opened-a-pr-what-can-i-expect)
+* [I've opened a PR, what can I expect?](#ive-opened-a-pr-what-can-i-expect)
 
 ***
 
@@ -39,3 +39,5 @@ In some very odd case we might reject the idea and we will explain why
 Hooray! Feature approved, let's do this! Now is the time to start working on this and get that PR in. Please make note of our coding guidelines and read up on ["I've opened a PR, what can I expect?"](#ive-opened-a-pr-what-can-i-expect)
 
 # I've opened a PR, what can I expect?
+
+# Someone asked me to write a "spec" first? What's that about?
