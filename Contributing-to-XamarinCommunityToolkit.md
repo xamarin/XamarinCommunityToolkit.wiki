@@ -7,6 +7,7 @@ On this page you will find different scenarios that might be true to you dependi
 * [I am a first-time contributor, what should I know?](#i-am-a-first-time-contributor-what-should-i-know)
 * [I have a great idea for a feature, what do I do?](#i-have-a-great-idea-for-a-feature-what-do-i-do)
 * [I've opened a PR, what can I expect?](#ive-opened-a-pr-what-can-i-expect)
+* [Someone asked me to write a "spec" first? What's that about?](#someone-asked-me-to-write-a-spec-first-whats-that-about)
 
 ***
 
