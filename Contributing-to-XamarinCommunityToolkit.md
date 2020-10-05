@@ -41,4 +41,32 @@ Hooray! Feature approved, let's do this! Now is the time to start working on thi
 
 # I've opened a PR, what can I expect?
 
+## Sign CLA
+When you opened the PR there is a couple of things going to happen. First, you will be asked to [sign a CLA](https://cla.dotnetfoundation.org/) if you haven't already done so. This will happen only if you contribute to the first time.
+
+## Continuous Integration Builds Kick Off
+Additionally, automated builds will start to kick off and check if your code compiles against the rest of the code. You can see the progress and result at the end of your PR page. If there are any errors, click on the details. You will be able to see the build status and the errors. To speed up the process, make sure you fix any errors in there and commit those.
+
+## Changes will be reviewed
+One of the core team, or someone from the community, will come in and review your changes. Now don't worry, we're all friends here. This review is meant to keep the quality high, make the code inline with our guidelines and maybe most of all: you should learn from it!
+
+The review is in no way meant to tell you what you did wrong. In fact, feel free to challenge all the comments on there, just have a good reason to do so. We definitely don't know everything and are open to learn and improve.
+
+A code review is kind of a weird thing. Your PR can still be merged with certain comments left open. Also a lot of comments might be questions for you to think about. It's not all about pointing out what is wrong, some part of it is us trying to figure out how this change fits into our codebase, another part is thinking ahead: how to we see this change evolve from here. 
+
+Don't thing that all the comments need a (code) fix. If the intention is not clear, feel free to ask what the commenter means and what action is suggested.
+
+## Improve PR with review comments and repeat
+See if the comments make sense, update your code, discuss and repeat until the PR is approved. If you feel the discussion is going nowhere or maybe your priorities in life have changed, please feel free to let us know that you do not wish to continue so we can take it from there and make sure we merge it. You will still get credited for the commits you did earlier.
+
+## The PR is merged and you are now a contributor!
+Celebrate, you did it! Your code is now part of the Xamarin Community Toolkit. When can we expect the next? ;)
+
+We try to respond to your PR and get it merged within a reasonable time. If you feel that we have forgotten about it, feel free to ping someone already involved in the discussion. 
+
 # Someone asked me to write a "spec" first? What's that about?
+A spec is not a very firmly defined thing. Have a look at our [spec template](https://github.com/xamarin/XamarinCommunityToolkit/blob/main/.github/ISSUE_TEMPLATE/new-api-spec.md) for a general idea. A spec is basically a more technically detailed description of your change. Depending on what that change is, you can already outline the API surface (all the public methods and members you're adding), describe some more in text, add screenshots or mocked up images, whatever makes your idea more clear without actually building it.
+
+This way, we can get a better understanding of how you want to implement your idea, without you already putting in all the work with the risk of us not accepting it at the end.
+
+If you have already opened an issue, just edit your initial comment with all the spec details. If you want to propose a feature and you already have some technical details in mind, open an [issue with the spec template](https://github.com/xamarin/XamarinCommunityToolkit/issues/new?assignees=&labels=feature-request&template=new-api-spec.md&title=%5BSpec%5D++) selected and start filling it in.
