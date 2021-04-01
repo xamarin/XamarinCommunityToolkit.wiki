@@ -1,20 +1,30 @@
 Welcome to the Xamarin Community Toolkit wiki!
 
-## FAQ
+# FAQ
 
-### What will happen to the Xamarin.CommunityToolkit after .NET MAUI is released?
+## .NET MAUI Support
 
-The short answer is: we don't know. We will have to see if it makes sense by the time .NET MAUI comes.
+This repo ([`xamarin/xamarincommunitytoolkit`](https://github.com/xamarin/XamarinCommunityToolkit)), and its associated NuGet Packages ([Xamarin.CommunityToolkit](https://www.nuget.org/packages/Xamarin.CommunityToolkit/) and [Xamarin.CommunityToolkit.Markup](https://www.nuget.org/packages/Xamarin.CommunityToolkit.Markup/)) will remain focused on Xamarin.Forms.
 
-The longer answer is: The purpose of the Xamarin Community Toolkit (XCT) at this time is quite clear. Provide helpers, behaviors, effects and even controls that a lot of users are repeatedly writing themselves, but are not in Xamarin.Forms for whatever reason.
+We are currently investigating the best way to create a Community Toolkit for .NET MAUI:
+- Option 1: Create a new GitHub repo (e.g. `dotnet/mauicommunitytoolkit`)
+- Option 2: Integrate with the [Windows Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit)
 
-In addition, with Forms 5 being the last major version and not seeing any significant new features from that point on until .NET MAUI, the XCT is a perfect place where features can live for a while. Everything that was experimental in Forms when Forms 5 was released will also transition to the XCT so people can still use these great components. This way, we have a community-driven addition to Forms that complements it and extends it for a very long time.
+Once .NET MAUI is released, we will ensure that the Xamarin.CommunityToolkit is backwards compatible with .NET MAUI. However, we will not be converting this repo to .NET MAUI; e.g. we will not be converting Xamarin.Forms Renderers to .NET MAUI Handlers.
 
-When .NET MAUI lands, we should reevaluate. As we see it right now, the XCT will forever live as a separate thing. When .NET MAUI comes, we will see what parts of the Toolkit might have matured enough to become part of .NET MAUI and with whatever is there we can decide if it makes sense to make a separate Toolkit for .NET MAUI. This also depends on how .NET MAUI will shape up. Another route that we are examining is collaborate with the [Windows Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit), as .NET MAUI and UWP grow closer together, that might be a great option to deduplicate our efforts.
+## Support Timeline
 
-We think there will always be room for a community backed toolkit for several reasons. The most important ones being: a smaller project where (new-ish) contributors can learn and grow and there will always be concepts that cannot go into .NET (MAUI) but will still come in very handy for users.
+Xamarin.CommunityToolkit will follow a similar [support timeline as Xamarin.Forms](https://devblogs.microsoft.com/dotnet/introducing-net-multi-platform-app-ui/?WT.mc_id=mobile-0000-bramin)
 
-### Should I consider to move my library code into the Xamarin.CommunityToolkit?
+### Maintenance Support
+
+We will continue to actively fix bugs thru November 2022
+
+### New Features / Enhancements
+
+We will continue to accept new features & enahancements until .NET 6 Preview 5 is released. After which, we will continue to maintenance support (bug fixes) while focusing the majority of our time on the [next community toolkit supporting .NET MAUI](#net-maui-support).
+
+## Should I consider to move my library code into the Xamarin.CommunityToolkit?
 First off; that is entirely up to you. If you have a great feature that will benefit Xamarin.Forms users, we would love to take it in. There are several reasons for you to want that: 
 
 * **Share the development load;** since we are with a core team (and hopefully a big community of contributors!) we can share the load to develop and maintain your code and you don't have to do it all by yourself. Of course, you can still be involved, in fact; we would love that!
