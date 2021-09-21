@@ -6,15 +6,23 @@ Welcome to the Xamarin Community Toolkit wiki!
 
 This repo ([`xamarin/xamarincommunitytoolkit`](https://github.com/xamarin/XamarinCommunityToolkit)), and its associated NuGet Packages ([Xamarin.CommunityToolkit](https://www.nuget.org/packages/Xamarin.CommunityToolkit/) and [Xamarin.CommunityToolkit.Markup](https://www.nuget.org/packages/Xamarin.CommunityToolkit.Markup/)) will remain focused on Xamarin.Forms.
 
-We are currently investigating the best way to create a Community Toolkit for .NET MAUI:
-- Option 1: Create a new GitHub repo (e.g. `dotnet/mauicommunitytoolkit`)
-- Option 2: Integrate with the [Windows Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit)
-
-Once .NET MAUI is released, we will ensure that the Xamarin.CommunityToolkit is backwards compatible with .NET MAUI. However, we will not be converting this repo to .NET MAUI; e.g. we will not be converting Xamarin.Forms Renderers to .NET MAUI Handlers.
+We have created two ways to use the Community Toolkit with .NET MAUI:
+- [`Xamarin.CommunityToolkit.MauiCompat` - A MAUI-compatible version of the Xamarin Community Toolkit](https://www.nuget.org/packages/Xamarin.CommunityToolkit.MauiCompat/)
+  - Recommended for porting existing Xamarin.Forms apps to .NET MAUI
+  - A stepping stone to help developers port existing Xamarin.Forms apps to .NET MAUI
+  - Will not receive new features and will be [deprecated alongside Xamarin.Forms](https://devblogs.microsoft.com/dotnet/introducing-net-multi-platform-app-ui/?WT.mc_id=mobile-0000-bramin)
+  - Not optimized for .NET MAUI; still uses Xamarin.Forms' Custom Renderers, not .NET MAUI Handlers
+  - More Information: [https://devblogs.microsoft.com/xamarin/introducing-net-maui-compatibility-for-the-xamarin-community-toolkit/](https://devblogs.microsoft.com/xamarin/introducing-net-maui-compatibility-for-the-xamarin-community-toolkit/?WT.mc_id=mobile-39515-bramin)
+- [`CommunityToolkit.Maui` - The Official .NET MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui)
+  - Recommended for all .NET MAUI apps going forward
+  - Will receive new features
+  - More Information: [https://devblogs.microsoft.com/dotnet/introducing-the-net-maui-community-toolkit-preview/](https://devblogs.microsoft.com/dotnet/introducing-the-net-maui-community-toolkit-preview/?WT.mc_id=mobile-0000-bramin)
 
 ## Support Timeline
 
 Xamarin.CommunityToolkit will follow a similar [support timeline as Xamarin.Forms](https://devblogs.microsoft.com/dotnet/introducing-net-multi-platform-app-ui/?WT.mc_id=mobile-0000-bramin)
+
+Going forward, we recommend everyone use the new [.NET MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui)
 
 ### Maintenance Support
 
