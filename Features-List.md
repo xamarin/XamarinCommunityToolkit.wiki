@@ -1,6 +1,8 @@
 # Features
 
-This page documents the features in [`Xamarin.CommunityToolkit`](#xamarincommunitytoolkit-features) and [`Xamarin.CommunityToolkit.Markup`](#xamarincommunitytoolkitmarkup-features).
+This page documents the features for the following Toolkits:
+- [`Xamarin.CommunityToolkit`](#xamarincommunitytoolkit-features)
+- [`Xamarin.CommunityToolkit.Markup`](#xamarincommunitytoolkitmarkup-features).
 
 ## Xamarin Community Toolkit Features
 
