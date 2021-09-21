@@ -70,7 +70,7 @@ This page documents the features for the following Toolkits:
 | IndexToArrayItemConverter | Converts an `int` index to corresponding array item and vice versa | [`IndexToArrayItemConverter `](https://docs.microsoft.com/xamarin/community-toolkit/converters/indextoarrayitemconverter?WT.mc_id=mobile-43581-bramin) |
 | IntToBoolConverter | Converts an `int` to corresponding `bool` and vice versa | [`IntToBoolConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/inttoboolconverter?WT.mc_id=mobile-43581-bramin) |
 | InvertedBoolConverter | Converts true to false and false to true. Simple as that! | [`InvertedBoolConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/invertedboolconverter?WT.mc_id=mobile-43581-bramin) |
-| IsInRangeConverter | Checks if the value is between minValue and maxValue, returning true if the value is within the range and false if the value is out of the range | TBD | 
+| IsInRangeConverter | Checks if the value is between minValue and maxValue, returning true if the value is within the range and false if the value is out of the range | [`IsInRangeConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/isinrangeconverter?WT.mc_id=mobile-43581-bramin) |
 | IsNotNullOrEmptyConverter | Converts the incoming value to a `bool` indicating whether or not the value is not null and not empty. | [`IsNotNullOrEmptyConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/isnotnulloremptyconverter?WT.mc_id=mobile-43581-bramin) |
 | IsNullOrEmptyConverter | Converts the incoming value to a `bool` indicating whether or not the value is null or empty | [`IsNullOrEmptyConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/isnulloremptyconverter?WT.mc_id=mobile-43581-bramin) |
 | ItemSelectedEventArgsConverter | Converts/Extracts the incoming value from `SelectedItemChangedEventArgs` object and returns the value of `SelectedItemChangedEventArgs.SelectedItem` property from it | [`ItemSelectedEventArgsConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/itemselectedeventargsconverter?WT.mc_id=mobile-43581-bramin) |
@@ -78,6 +78,13 @@ This page documents the features for the following Toolkits:
 | ListIsNotNullOrEmptyConverter | Converts the incoming value to a `bool` indicating whether or not the value is not null and not empty | [`ListIsNotNullOrEmptyConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/listisnotnulloremptyconverter?WT.mc_id=mobile-43581-bramin) |
 | ListIsNullOrEmptyConverter | Converts the incoming value to a `bool` indicating whether or not the value is null or empty | [`ListIsNullOrEmptyConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/listisnulloremptyconverter?WT.mc_id=mobile-43581-bramin) |
 | ListToStringConverter | Concatenates the members of a collection, using the specified separator between each member | [`ListToStringConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/listtostringconverter?WT.mc_id=mobile-43581-bramin) |
+| MathExpressionConverter | A converter that allows users to calculate an expression at runtime from supplied arguments | [`MathExpressionConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/mathexpressionconverter) |
+| MultiConverter | Converts an incoming value using all of the incoming converters in sequence | [`MultiConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/multiconverter?WT.mc_id=mobile-43581-bramin) |
+| NotEqualConverter | Checks whether the incoming value doesn't equal the provided parameter | [`NotEqualConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/notequalconverter?WT.mc_id=mobile-43581-bramin) |
+| StateToBooleanConverter | This converter can be used with `StateLayout` to determine if a certain state is visible | TBD |
+| StringToListConverter | | [`StringToListConverter`](https://docs.microsoft.com/xamarin/community-toolkit/converters/stringtolistconverter?WT.mc_id=mobile-43581-bramin) |
+| TextCaseConverter | Converts `string` and `char` to certain case as specified with `Type` or the parameter of the Convert method |  TBD | TimeSpanToDoubleConverter | Converts a `TimeSpan` to a `double` value expressed in seconds | TBD |
+| VariableMultiValueConverter | Allows users to convert multiple `bool` value bindings to a single `bool` | TBD |
 
 
 ## Xamarin Community Toolkit Markup Features
