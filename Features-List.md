@@ -1,8 +1,8 @@
 # Features
 
-This page documents the features in `Xamarin.CommunityToolkit` and `Xamarin.CommunityToolkit.Markup`.
+This page documents the features in [`Xamarin.CommunityToolkit`](#xamarincommunitytoolkit-features) and [`Xamarin.CommunityToolkit.Markup`](#xamarincommunitytoolkitmarkup-features).
 
-## `Xamarin.CommunityToolkit`
+## Xamarin Community Toolkit Features
 
 ### Behaviors
 
@@ -30,11 +30,27 @@ This page documents the features in `Xamarin.CommunityToolkit` and `Xamarin.Comm
 
 | Feature | Description | Documentation |
 | ------- | ----------- | ------------- |
-| CharactersValidationBehavior | A behavior that allows the user to validate text input depending on specified parameters | [`CharactersValidationBehavior`](https://docs.microsoft.com/en-us/xamarin/community-toolkit/behaviors/charactersvalidationbehavior?WT.mc_id=mobile-43581-bramin)
+| EmailValidationBehavior | A behavior that allows the user to validate text input depending on specified parameters | [`CharactersValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/charactersvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| CharactersValidationBehavior | A behavior that allows users to determine whether or not text input is a valid e-mail address | [`EmailValidationBehavior `](https://docs.microsoft.com/en-us/xamarin/community-toolkit/behaviors/emailvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| MultiValidationBehavior | A behavior that allows the user to combine multiple validators to validate text input depending on specified parameters | [`MultiValidationBehavior `](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/multivalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| NumericValidationBehavior | A behavior that allows the user to determine if text input is a valid numeric value | [`NumericValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/numericvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| RequiredStringValidationBehavior | A behavior that allows the user to determine if text input is equal to specific text | [`RequiredStringValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/requiredstringvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| TextValidationBehavior | A behavior that allows the user to validate a given text depending on specified parameters | [`TextValidationBehavior `](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/textvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| UriValidationBehavior | A behavior that allows users to determine whether or not text input is a valid URI | [`UriValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/urivalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
 
-
-## `Xamarin.CommunityToolkit.Markup`
+#### Other
 
 | Feature | Description | Documentation |
 | ------- | ----------- | ------------- |
-| 
+| EventToCommandBehavior | A behavior that allows the user to invoke an `ICommand` through an event | [`EventToCommandBehavior `](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/eventtocommandbehavior?WT.mc_id=mobile-43581-bramin) | 
+| ImpliedOrderGridBehavior | Enables you to automatically assign a `Grid` row and column to a view based on the order the view is added to the `Grid`  | [`ImpliedOrderGridBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/impliedordergridbehavior?WT.mc_id=mobile-43581-bramin) | 
+| MaskedBehavior | A behavior that allows the user to define an input mask for data entry | [`MskedBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/maskedbehavior?WT.mc_id=mobile-43581-bramin) | 
+| MaxLengthReachedBehavior | A behavior that allows the user to trigger an action when a user has reached the maximum length allowed on an `InputView` | [`MaxLengthReachedBehavior `](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/maxlengthreachedbehavior?WT.mc_id=mobile-43581-bramin) | 
+| ProgressBarAnimationBehavior | A behavior that animates a `ProgressBar` | TBD | 
+| UserStoppedTypingBehavior | A behavior that allows the user to trigger an action when a user has stopped data input any `InputView` | [`UserStoppedTypingBehavior `](https://docs.microsoft.com/en-us/xamarin/community-toolkit/behaviors/userstoppedtypingbehavior?WT.mc_id=mobile-43581-bramin) | 
+
+
+## Xamarin Community Toolkit Markup Features
+
+| Feature | Description | Documentation |
+| ------- | ----------- | ------------- |
