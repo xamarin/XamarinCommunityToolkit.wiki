@@ -1,7 +1,14 @@
-# Features
+# Xamarin Community Toolkit Features
 
 This page documents the features for the following Toolkits:
 - [`Xamarin.CommunityToolkit`](#Xamarin-community-toolkit-features)
+  - [Behaviors](#behaviors)
+  - [Converters](#converters)
+  - [Effects](#effects)
+  - [Helpers](#helpers)
+  - [Object Model](#object-model)
+  - [Platform Configuration](#platform-configuration)
+  - [Views](#views)
 - [`Xamarin.CommunityToolkit.Markup`](#Xamarin-community-toolkit-markup-features)
 
 ## Xamarin Community Toolkit Features
@@ -86,8 +93,83 @@ This page documents the features for the following Toolkits:
 | TextCaseConverter | Converts `string` and `char` to certain case as specified with `Type` or the parameter of the Convert method |  TBD | TimeSpanToDoubleConverter | Converts a `TimeSpan` to a `double` value expressed in seconds | TBD |
 | VariableMultiValueConverter | Allows users to convert multiple `bool` value bindings to a single `bool` | TBD |
 
-
-## Xamarin Community Toolkit Markup Features
+### Effects
 
 | Feature | Description | Documentation |
 | ------- | ----------- | ------------- |
+| IconTintColorEffect | Tints a `VisualElement` to a specific `Color` | TBD |
+| LifeCycleEffect | An effect to subscribe to the View's lifecycle events | [`LifeCycleEffect`](https://docs.microsoft.com/xamarin/community-toolkit/effects/lifecycleeffect?WT.mc_id=mobile-43581-bramin) |
+| RemoveBorderEffect | Removes a border from a `VisualElement` | TBD |
+| SafeAreaEffect | Indicates whether or not that element should take current safe areas into account | [`SafeAreaEffect`](https://docs.microsoft.com/xamarin/community-toolkit/effects/safeareaeffect?WT.mc_id=mobile-43581-bramin) |
+| SelectAllTextEffect | Highlights all text when an `InputView` is selected | TBD |
+| SemanticEffect | Provides descriptive text for screen readers to any `VisualElement` | TBD |
+| ShadowEffect | Add a shadow to any `VisualElement` | TBD |
+| StatusBarEffect | Set the color and style of the status bar | TBD | 
+| TouchEffect | Adds additional touch events to any `VisualElement` | TBD |
+| VisualFeedbackEffect | Adds color to a `VisualElement` when touched | TBD |
+
+### Extensions
+
+| Feature | Description | Documentation |
+| ------- | ----------- | ------------- |
+| ColorTo | Animation to change the `Color` of a `VisualElement` | TBD |
+| ColorExtensions | Extension methods for `Color`, e.g. `ToRgbString`, ToCmykString` | TBD |
+| ImageResourceExtension | Provides ImageSource by Resource Id from the current app's assembly | [`ImageResourceExtension`](https://docs.microsoft.com/xamarin/community-toolkit/extensions/imageresourceextension?WT.mc_id=mobile-43581-bramin) |
+| TranslateExtension | Allows users to handle multi-language support at runtime | [`TranslateExtension`](https://docs.microsoft.com/xamarin/community-toolkit/extensions/translateextension?WT.mc_id=mobile-43581-bramin) |
+
+### Helpers
+
+| Feature | Description | Documentation |
+| ------- | ----------- | ------------- |
+| DelegateWeakEventManager | Weak Delegate event manager that allows for garbage collection when the EventHandler is still subscribed | [`DelegateWeakEventManager `](https://docs.microsoft.com/xamarin/community-toolkit/helpers/delegateweakeventmanager?WT.mc_id=mobile-43581-bramin) |
+| LocalizationResourceManager | Enables users to respond to culture changes at runtime | [`LocalizationResourceManager `](https://docs.microsoft.com/en-us/xamarin/community-toolkit/helpers/localizationresourcemanager?WT.mc_id=mobile-43581-bramin) |
+| WeakEventManager<T> | Weak event manager that allows for garbage collection when the EventHandler is still subscribed | [`WeakEventManager`](https://docs.microsoft.com/xamarin/community-toolkit/helpers/weakeventmanagert?WT.mc_id=mobile-43581-bramin) |
+
+### Object Model
+
+| Feature | Description | Documentation |
+| ------- | ----------- | ------------- |
+| AsyncCommand | An implementation of `IAsyncCommand`. Allows Commands to safely be used asynchronously with `Task`. | [`AsyncCommand`](https://docs.microsoft.com/xamarin/community-toolkit/objectmodel/asynccommand?WT.mc_id=mobile-43581-bramin) |
+| AsyncValueCommand | An implementation of `IAsyncValueCommand`. Allows Commands to safely be used asynchronously with `ValueTask`. | [`AsyncValueCommand`](https://docs.microsoft.com/xamarin/community-toolkit/objectmodel/asyncvaluecommand?WT.mc_id=mobile-43581-bramin) |
+| CommandFactory | | [`CommandFactory`](https://docs.microsoft.com/xamarin/community-toolkit/objectmodel/commandfactory?WT.mc_id=mobile-43581-bramin) |
+| Grouping | Grouping of items by key into ObservableRange | TBD |
+| ObservableObject | Observable object with INotifyPropertyChanged implemented using WeakEventManager | TBD |
+| ObservableRangeCollection | Represents a dynamic data collection that provides notifications when items get added, removed, or when the whole list is refreshed | TBD |
+
+### Platform Configuration
+
+| Feature | Description | Documentation |
+| ------- | ----------- | ------------- |
+| PopUp Arrow Direction | iOS-specific implementation allowing the user to configure the Popup Arrow Direction | TBD |
+| Popup Border Color | Windows-specific implementation allowing the user to configure the Popup Border Color | TBD |
+| Navigation Bar Effect | Android-specific implementation allowing the user to customize the Navigation Bar | TBD |
+
+### Views
+
+| Feature | Description | Documentation |
+| ------- | ----------- | ------------- |
+| AvatarView | Allows the user to display an avatar or the user's initials if no avatar is available | [`AvatarView`](https://docs.microsoft.com/xamarin/community-toolkit/views/avatarview?WT.mc_id=mobile-43581-bramin) |
+| BadgeView | Allows the user to show a badge with a string value on top of any control  | [`BadgeView`](https://docs.microsoft.com/xamarin/community-toolkit/views/badgeview?WT.mc_id=mobile-43581-bramin) |
+| CameraView | Enables the user to display a preview of the camera output | [`CameraView`](https://docs.microsoft.com/xamarin/community-toolkit/views/cameraview?WT.mc_id=mobile-43581-bramin) |
+| DockLayout | Makes it easy to dock content in all four directions (top, bottom, left and right) | [`DockLayout`](https://docs.microsoft.com/xamarin/community-toolkit/views/docklayout?WT.mc_id=mobile-43581-bramin) |
+| DrawingView | Allows you to draw one or multiple lines on a canvas | TBD |
+| Expander | Provides an expandable container to host any content | [`Expander`](https://docs.microsoft.com/xamarin/community-toolkit/views/expander?WT.mc_id=mobile-43581-bramin) |
+| GravatarImageSource | Allows the use of Gravatar Images | TBD |
+| HexLayout | A `Layout` that arranges the elements in a honeycomb pattern | TBD |
+| LazyView | Allows you to delay the initialization of a `View` | [`LazyView`](https://docs.microsoft.com/xamarin/community-toolkit/views/lazyview?WT.mc_id=mobile-43581-bramin) |
+| MediaElement | A view for playing video and audio | [`MediaElement`](https://docs.microsoft.com/xamarin/community-toolkit/views/mediaelement?WT.mc_id=mobile-43581-bramin) |
+| Popup | A customizable popup | TBD |
+| RangeSlider | Enables the user to select a range of values through a slider bar interface | [`RangeSlider`]( https://docs.microsoft.com/en-us/xamarin/community-toolkit/views/rangeslider?WT.mc_id=mobile-43581-bramin) |
+| SemanticOrderView | Accessibility augmentation to set the order of `VisualElements` for screen readers   | TBD |
+| SideMenuView | Adds a swipe-able side menu | TBD |
+| Snackbar | Adds a snackbar | TBD |
+| Shield | A type of badge that has two colored sections that contain text | [`Shield`](https://docs.microsoft.com/xamarin/community-toolkit/views/shield?WT.mc_id=mobile-43581-bramin) |
+| StateLayout | Enables the user to turn any layout element like a `Grid` or `StackLayout` into an individual state-aware element  | [`StateLayout`](https://docs.microsoft.com/xamarin/community-toolkit/views/statelayout?WT.mc_id=mobile-43581-bramin) |
+| TabView | Allows the user to display a set of tabs and their content | [`TabView `]( https://docs.microsoft.com/xamarin/community-toolkit/views/tabview?WT.mc_id=mobile-43581-bramin) |
+| UniformGrid | A `Grid` with all rows and columns have the same size | [`UniformGrid`](https://docs.microsoft.com/xamarin/community-toolkit/views/uniformgrid?WT.mc_id=mobile-43581-bramin) |
+| ViewSwitcher | Allows transitions between `VisualElement` | TBD | 
+
+## Xamarin Community Toolkit Markup Features
+
+
+
