@@ -1,7 +1,6 @@
 # Xamarin Community Toolkit Features
 
-This page documents the features for the following Toolkits:
-- [`Xamarin.CommunityToolkit`](#Xamarin-community-toolkit-features)
+This page documents the features for the [`Xamarin.CommunityToolkit`](#Xamarin-community-toolkit-features):
   - [Behaviors](#behaviors)
   - [Converters](#converters)
   - [Effects](#effects)
@@ -9,7 +8,6 @@ This page documents the features for the following Toolkits:
   - [Object Model](#object-model)
   - [Platform Configuration](#platform-configuration)
   - [Views](#views)
-- [`Xamarin.CommunityToolkit.Markup`](#Xamarin-community-toolkit-markup-features)
 
 ## Xamarin Community Toolkit Features
 
@@ -168,8 +166,5 @@ This page documents the features for the following Toolkits:
 | TabView | Allows the user to display a set of tabs and their content | [`TabView `]( https://docs.microsoft.com/xamarin/community-toolkit/views/tabview?WT.mc_id=mobile-43581-bramin) |
 | UniformGrid | A `Grid` with all rows and columns have the same size | [`UniformGrid`](https://docs.microsoft.com/xamarin/community-toolkit/views/uniformgrid?WT.mc_id=mobile-43581-bramin) |
 | ViewSwitcher | Allows transitions between `VisualElement` | TBD | 
-
-## Xamarin Community Toolkit Markup Features
-
 
 
