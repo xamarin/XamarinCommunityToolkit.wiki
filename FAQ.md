@@ -1,5 +1,3 @@
-# FAQ
-
 ## .NET MAUI Support
 
 This repo ([`xamarin/xamarincommunitytoolkit`](https://github.com/xamarin/XamarinCommunityToolkit)), and its associated NuGet Packages ([Xamarin.CommunityToolkit](https://www.nuget.org/packages/Xamarin.CommunityToolkit/) and [Xamarin.CommunityToolkit.Markup](https://www.nuget.org/packages/Xamarin.CommunityToolkit.Markup/)) will remain focused on Xamarin.Forms.
