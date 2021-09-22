@@ -1,5 +1,3 @@
-Welcome to the Xamarin Community Toolkit wiki!
-
 # FAQ
 
 ## .NET MAUI Support
