@@ -23,7 +23,6 @@ This page documents the features for the [`Xamarin.CommunityToolkit`](#Xamarin-c
 | FlipVerticalAnimation | Rotate a `VisualElement ` around its y-axis | TBD |
 | RotateAnimation | Rotate a `VisualElement ` around its z-axis | TBD | 
 | ScaleAnimation | Increase the size of a `VisualElement `, then return it to its original size | TBD |
-| SetFocusOnEntryCompletedBehavior | An attached property for entries that allows the user to specify what `VisualElement` should gain focus after the user completes that entry | [`SetFocusOnEntryCompletedBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/setfocusonentrycompletedbehavior?WT.mc_id=mobile-43581-bramin) |
 | ShakeAnimation | Shake a `VisualElement ` left and right | TBD |
 
 #### Attached Behaviors
