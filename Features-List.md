@@ -18,7 +18,6 @@ This page documents the features for the [`Xamarin.CommunityToolkit`](#Xamarin-c
 | Feature | Description | Documentation |
 | ------- | ----------- | ------------- |
 | AnimationBehavior | A `Behavior` that allows `TapGestureRecognizer` to be used as `ICommand AnimateCommand` | TBD | 
-| CharactersValidationBehavior | A behavior that allows the user to validate text input depending on specified parameters | [`CharactersValidationBehavior`](https://docs.microsoft.com/en-us/xamarin/community-toolkit/behaviors/charactersvalidationbehavior?WT.mc_id=mobile-43581-bramin)
 | FadeAnimation | Fade Out then Fade In a `VisualElement ` | TBD |
 | FlipHorizontalAnimation | Rotate a `VisualElement ` around its x-axis | TBD |
 | FlipVerticalAnimation | Rotate a `VisualElement ` around its y-axis | TBD |
@@ -37,8 +36,8 @@ This page documents the features for the [`Xamarin.CommunityToolkit`](#Xamarin-c
 
 | Feature | Description | Documentation |
 | ------- | ----------- | ------------- |
-| EmailValidationBehavior | A behavior that allows the user to validate text input depending on specified parameters | [`CharactersValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/charactersvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
-| CharactersValidationBehavior | A behavior that allows users to determine whether or not text input is a valid e-mail address | [`EmailValidationBehavior `](https://docs.microsoft.com/en-us/xamarin/community-toolkit/behaviors/emailvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| CharactersValidationBehavior | A behavior that allows the user to validate text input depending on specified parameters | [`CharactersValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/charactersvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
+| EmailValidationBehavior | A behavior that allows users to determine whether or not text input is a valid e-mail address | [`EmailValidationBehavior `](https://docs.microsoft.com/en-us/xamarin/community-toolkit/behaviors/emailvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
 | MultiValidationBehavior | A behavior that allows the user to combine multiple validators to validate text input depending on specified parameters | [`MultiValidationBehavior `](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/multivalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
 | NumericValidationBehavior | A behavior that allows the user to determine if text input is a valid numeric value | [`NumericValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/numericvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
 | RequiredStringValidationBehavior | A behavior that allows the user to determine if text input is equal to specific text | [`RequiredStringValidationBehavior`](https://docs.microsoft.com/xamarin/community-toolkit/behaviors/requiredstringvalidationbehavior?WT.mc_id=mobile-43581-bramin) | 
