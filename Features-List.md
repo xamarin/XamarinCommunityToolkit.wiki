@@ -154,7 +154,7 @@ This page documents the features for the [`Xamarin.CommunityToolkit`](#Xamarin-c
 | HexLayout | A `Layout` that arranges the elements in a honeycomb pattern | TBD |
 | LazyView | Allows you to delay the initialization of a `View` | [`LazyView`](https://docs.microsoft.com/xamarin/community-toolkit/views/lazyview?WT.mc_id=mobile-43581-bramin) |
 | MediaElement | A view for playing video and audio | [`MediaElement`](https://docs.microsoft.com/xamarin/community-toolkit/views/mediaelement?WT.mc_id=mobile-43581-bramin) |
-| Popup | A customizable popup | TBD |
+| Popup | A customizable popup | [`Popup`](https://docs.microsoft.com/en-gb/xamarin/community-toolkit/views/popup) |
 | RangeSlider | Enables the user to select a range of values through a slider bar interface | [`RangeSlider`]( https://docs.microsoft.com/en-us/xamarin/community-toolkit/views/rangeslider?WT.mc_id=mobile-43581-bramin) |
 | SemanticOrderView | Accessibility augmentation to set the order of `VisualElements` for screen readers   | TBD |
 | SideMenuView | Adds a swipe-able side menu | TBD |
