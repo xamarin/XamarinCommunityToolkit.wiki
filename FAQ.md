@@ -22,11 +22,11 @@ Going forward, we recommend everyone use the new [.NET MAUI Community Toolkit](h
 
 ### Maintenance Support
 
-We will continue to actively fix bugs thru November 2022
+We will continue to actively fix bugs thru May 2024 which is the [end date for the support](https://dotnet.microsoft.com/platform/support/policy/xamarin) of the Xamarin products.
 
 ### New Features / Enhancements
 
-We will continue to accept new features & enahancements until .NET 6 Preview 5 is released. After which, we will continue to maintenance support (bug fixes) while focusing the majority of our time on the [next community toolkit supporting .NET MAUI](#net-maui-support).
+We will continue to accept new features & enhancements until .NET 6 Preview 5 is released. After which, we will continue to maintenance support (bug fixes) while focusing the majority of our time on the [next community toolkit supporting .NET MAUI](#net-maui-support).
 
 ## Should I consider to move my library code into the Xamarin.CommunityToolkit?
 First off; that is entirely up to you. If you have a great feature that will benefit Xamarin.Forms users, we would love to take it in. There are several reasons for you to want that: 
